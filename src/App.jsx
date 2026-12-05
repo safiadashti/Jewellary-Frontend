@@ -1,7 +1,7 @@
 import React,{useEffect,useMemo,useState} from "react";
 import {ShoppingBag,Heart,User,Search,Menu,X,ArrowRight,Star,Truck,ShieldCheck,Sparkles,Package,LogOut,LayoutDashboard,Plus,Minus,Trash2,CheckCircle,Clock,Mail,Phone,MapPin} from "lucide-react";
 
-const API=import.meta.env.VITE_API_URL||"http://localhost:5000/api";
+const API=import.meta.env.VITE_API_URL||"https://jewellary-backend-4a4q.vercel.app/";
 const money=n=>`Rs. ${Number(n||0).toLocaleString("en-PK")}`;
 const imgFallback="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=900";
 const seed=[
